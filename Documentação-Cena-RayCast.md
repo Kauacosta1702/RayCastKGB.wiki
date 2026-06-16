@@ -1,10 +1,9 @@
 
+## Refências  
 
 ## Cena
 
 ## Conceitos aplicados  
-
-## Referências
 
 ## Alunos
 Bruna Rosa Bueno  
