@@ -22,4 +22,4 @@ Bruna Rosa Bueno
 Kauã Costa de Oliveira
 
 ## Link do projeto  
-https://github.com/Kauacosta1702/RayCastKGB.wiki.git
+https://github.com/Kauacosta1702/RayCastKGB.git
